@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="Inter, Segoe UI, Arial, sans-serif">
+  <defs>
+    <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a0d16"/>
+      <stop offset=".45" stop-color="#1a0b2e"/>
+      <stop offset="1" stop-color="#0b0b0f"/>
+    </linearGradient>
+    <linearGradient id="fade" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b0b0f" stop-opacity="0"/>
+      <stop offset="1" stop-color="#0b0b0f"/>
+    </linearGradient>
+    <linearGradient id="side" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0b0f" stop-opacity=".95"/>
+      <stop offset=".6" stop-color="#0b0b0f" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".72" cy=".35" r=".55">
+      <stop offset="0" stop-color="#e50914" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#e50914" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="p1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff6b6b"/><stop offset="1" stop-color="#5b1a7a"/></linearGradient>
+    <linearGradient id="p2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4facfe"/><stop offset="1" stop-color="#1b2a6b"/></linearGradient>
+    <linearGradient id="p3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6d365"/><stop offset="1" stop-color="#c2410c"/></linearGradient>
+    <linearGradient id="p4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#43e97b"/><stop offset="1" stop-color="#0f5132"/></linearGradient>
+    <linearGradient id="p5" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f093fb"/><stop offset="1" stop-color="#7c1d6f"/></linearGradient>
+    <linearGradient id="p6" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a1c4fd"/><stop offset="1" stop-color="#3b3f8f"/></linearGradient>
+  </defs>
+  <rect width="1440" height="900" fill="#0b0b0f"/>
+  <rect width="1440" height="600" fill="url(#hero)"/>
+  <rect width="1440" height="600" fill="url(#glow)"/>
+  <!-- silhouette art -->
+  <g opacity=".5">
+    <circle cx="1060" cy="250" r="150" fill="#ff2a36" opacity=".25"/>
+    <path d="M900 600 C 940 420, 1000 330, 1060 320 C 1130 310, 1190 420, 1230 600 Z" fill="#0b0b0f" opacity=".8"/>
+    <circle cx="1062" cy="285" r="58" fill="#0b0b0f" opacity=".85"/>
+  </g>
+  <rect width="1440" height="600" fill="url(#side)"/>
+  <rect y="380" width="1440" height="220" fill="url(#fade)"/>
+  <!-- nav -->
+  <text x="58" y="48" font-size="30" font-weight="900" fill="#e50914" letter-spacing="-1">ANI<tspan fill="#fff">FLIX</tspan></text>
+  <g font-size="15" fill="#d4d4dc"><text x="200" y="45" fill="#fff" font-weight="700">Beranda</text><text x="280" y="45">Series</text><text x="343" y="45">Film</text><text x="393" y="45">Trending</text><text x="473" y="45">Rating Tertinggi</text></g>
+  <rect x="1348" y="18" width="34" height="34" rx="6" fill="#c026d3"/>
+  <circle cx="1300" cy="34" r="8" fill="none" stroke="#fff" stroke-width="2"/>
+  <!-- hero copy -->
+  <rect x="58" y="210" width="86" height="24" rx="4" fill="#e50914"/><text x="70" y="227" font-size="12" font-weight="800" fill="#fff">TRENDING</text>
+  <text x="58" y="300" font-size="62" font-weight="900" fill="#fff">Shadow Blade</text>
+  <text x="58" y="340" font-size="16" fill="#46d369" font-weight="700">98% Match  <tspan fill="#a3a3b2" font-weight="400">  2026 · 24 Episode · Action · Fantasy</tspan></text>
+  <text x="58" y="378" font-size="17" fill="#d4d4dc">Trailer diputar otomatis, info lengkap dari MyAnimeList &amp; IMDb,</text>
+  <text x="58" y="402" font-size="17" fill="#d4d4dc">subtitle Bahasa Indonesia, langsung tonton tanpa ribet.</text>
+  <rect x="58" y="430" width="150" height="50" rx="6" fill="#fff"/><path d="M84 443 l16 12 -16 12z" fill="#000"/><text x="112" y="462" font-size="18" font-weight="800" fill="#000">Tonton</text>
+  <rect x="222" y="430" width="190" height="50" rx="6" fill="#6d6d6e" opacity=".7"/><text x="248" y="462" font-size="18" font-weight="700" fill="#fff">ⓘ  Info Lainnya</text>
+  <!-- rows -->
+  <text x="58" y="630" font-size="22" font-weight="800" fill="#fff">Top 10 Minggu Ini</text>
+  <g>
+    <rect x="58" y="650" width="190" height="270" rx="10" fill="url(#p1)"/>
+    <rect x="262" y="650" width="190" height="270" rx="10" fill="url(#p2)"/>
+    <rect x="466" y="650" width="190" height="270" rx="10" fill="url(#p3)"/>
+    <rect x="670" y="650" width="190" height="270" rx="10" fill="url(#p4)"/>
+    <rect x="874" y="650" width="190" height="270" rx="10" fill="url(#p5)"/>
+    <rect x="1078" y="650" width="190" height="270" rx="10" fill="url(#p6)"/>
+    <rect x="1282" y="650" width="190" height="270" rx="10" fill="url(#p1)"/>
+  </g>
+  <g font-size="96" font-weight="900" fill="none" stroke="#fff" stroke-width="3" opacity=".9">
+    <text x="70" y="860">1</text><text x="274" y="860">2</text><text x="478" y="860">3</text><text x="682" y="860">4</text><text x="886" y="860">5</text><text x="1090" y="860">6</text>
+  </g>
+</svg>
