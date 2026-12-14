@@ -19,6 +19,20 @@ export const metadata: Metadata = {
     images: ["/projects/madstore.webp"],
   },
   icons: { icon: "/favicon.svg" },
+  alternates: { canonical: "/" },
+  twitter: { card: "summary_large_image" },
+};
+
+const personLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Muhammad Rizki Syahputra",
+  url: "https://me.madzeee.com",
+  jobTitle: "Cyber Security Specialist & Full Stack Developer",
+  address: { "@type": "PostalAddress", addressLocality: "Pekanbaru", addressCountry: "ID" },
+  alumniOf: "Islamic University of Riau",
+  knowsAbout: ["Penetration Testing", "Vulnerability Assessment", "Bug Hunting", "Next.js", "Node.js", "React"],
+  sameAs: ["https://github.com/madriztra", "https://www.linkedin.com/in/madriztra/"],
 };
 
 export const viewport: Viewport = { themeColor: "#05070d" };
@@ -26,7 +40,13 @@ export const viewport: Viewport = { themeColor: "#05070d" };
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${grotesk.variable} ${jetbrains.variable}`}>
-      <body className="font-sans">{children}</body>
+      <body className="font-sans">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }}
+        />
+        {children}
+      </body>
     </html>
   );
 }
